@@ -1,0 +1,1360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173d29">
+
+<title>QTS Pet Treats | Natural Treats for Dogs & Cats</title>
+<meta name="description" content="Discover QTS natural air-dried chicken feet treats for dogs and cats. Simple ingredients, delicious crunch and natural goodness for happy pets.">
+<meta name="keywords" content="QTS pet treats, chicken feet for dogs, chicken feet for cats, natural pet treats, air dried pet treats">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #173d29;
+  --green2: #28583a;
+  --lime: #c6d99b;
+  --cream: #faf8f0;
+  --white: #ffffff;
+  --brown: #a47748;
+  --text: #28352b;
+  --muted: #737b71;
+  --border: #e9e8dc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+button { font-family: inherit; cursor: pointer; }
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.announcement {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 9px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+header {
+  background: rgba(250,248,240,.97);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--green);
+  letter-spacing: 2px;
+}
+
+.logo small {
+  display: block;
+  font: 700 9px 'DM Sans', sans-serif;
+  letter-spacing: 4px;
+  text-align: center;
+  color: var(--brown);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nav-links a:hover { color: var(--brown); }
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cart-button {
+  border: 1px solid var(--green);
+  color: var(--green);
+  background: transparent;
+  padding: 10px 17px;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.cart-count {
+  background: var(--green);
+  color: white;
+  padding: 2px 7px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  font-size: 27px;
+  color: var(--green);
+}
+
+.btn {
+  display: inline-block;
+  border: 0;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 13px;
+  transition: .25s;
+}
+
+.btn:hover { transform: translateY(-3px); }
+
+.btn-green {
+  background: var(--green);
+  color: white;
+}
+
+.btn-light {
+  background: white;
+  color: var(--green);
+}
+
+.btn-outline {
+  border: 1px solid var(--green);
+  color: var(--green);
+  background: transparent;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 610px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(12,37,23,.88), rgba(12,37,23,.25)),
+    url('assets/images/qts-hero.jpg') center/cover no-repeat;
+  color: white;
+}
+
+.hero-content { max-width: 650px; padding: 90px 0; }
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 800;
+  color: var(--lime);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(43px, 6vw, 76px);
+  line-height: 1.08;
+  margin-bottom: 22px;
+}
+
+.hero h1 span { color: var(--lime); }
+
+.hero p {
+  font-size: 16px;
+  max-width: 500px;
+  color: #f0f0e9;
+  margin-bottom: 30px;
+}
+
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.hero-note {
+  margin-top: 30px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #e0e9d7;
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  background: white;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  text-align: center;
+  gap: 20px;
+}
+
+.trust-item {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.trust-item span {
+  display: block;
+  font-size: 23px;
+  margin-bottom: 4px;
+}
+
+/* GENERAL SECTIONS */
+
+section { padding: 90px 0; }
+
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+.section-heading .eyebrow { color: var(--brown); }
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--green);
+  font-size: clamp(30px,4vw,45px);
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* PRODUCTS */
+
+.products { background: white; }
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 28px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.product-card {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,.07);
+}
+
+.product-image {
+  height: 280px;
+  position: relative;
+  background: #eae5d5;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: var(--green);
+  color: white;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.product-info { padding: 25px; }
+
+.product-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: var(--green);
+}
+
+.product-info p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 10px 0 18px;
+}
+
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.price {
+  font-size: 13px;
+  color: var(--green);
+  font-weight: 800;
+}
+
+.product-bottom button {
+  padding: 11px 17px;
+  font-size: 11px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-image {
+  min-height: 420px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #e7e0d0;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+}
+
+.about-content .eyebrow { color: var(--brown); }
+
+.about-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 43px;
+  line-height: 1.2;
+  color: var(--green);
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 17px;
+}
+
+.about-points {
+  list-style: none;
+  margin: 22px 0;
+}
+
+.about-points li {
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.about-points li::before {
+  content: "✓";
+  color: var(--green2);
+  margin-right: 10px;
+}
+
+/* BENEFITS */
+
+.benefits {
+  background: var(--green);
+  color: white;
+}
+
+.benefits .section-heading h2 { color: white; }
+.benefits .section-heading p { color: #d2dfd0; }
+.benefits .eyebrow { color: var(--lime); }
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.benefit-card {
+  background: rgba(255,255,255,.07);
+  padding: 28px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 15px;
+}
+
+.benefit-icon { font-size: 32px; margin-bottom: 15px; }
+
+.benefit-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.benefit-card p {
+  color: #d2dfd0;
+  font-size: 13px;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.process-card {
+  text-align: center;
+  padding: 25px;
+}
+
+.process-number {
+  background: var(--lime);
+  color: var(--green);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 17px;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.process-card h3 {
+  color: var(--green);
+  font-family: 'Playfair Display',serif;
+  margin-bottom: 10px;
+}
+
+.process-card p { font-size: 13px; color: var(--muted); }
+
+/* WHOLESALE */
+
+.wholesale {
+  background: #eeeede;
+  text-align: center;
+}
+
+.wholesale-content { max-width: 700px; margin: auto; }
+
+.wholesale h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: 42px;
+  color: var(--green);
+  margin-bottom: 15px;
+}
+
+.wholesale p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 50px;
+}
+
+.contact-info h2 {
+  font-family: 'Playfair Display',serif;
+  color: var(--green);
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.contact-info p { color: var(--muted); font-size: 14px; }
+
+.contact-detail {
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+.contact-detail strong {
+  display: block;
+  color: var(--green);
+  margin-bottom: 4px;
+}
+
+.contact-form {
+  background: white;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background: var(--cream);
+  font: inherit;
+  font-size: 13px;
+}
+
+.contact-form textarea { min-height: 120px; resize: vertical; }
+
+/* FOOTER */
+
+footer {
+  background: #102d1e;
+  color: white;
+  padding: 55px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 30px;
+  padding-bottom: 35px;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display',serif;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.footer-grid p {
+  color: #c3d1c2;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.footer-grid h4 { margin-bottom: 15px; color: var(--lime); }
+
+.footer-grid ul { list-style: none; }
+
+.footer-grid li {
+  font-size: 12px;
+  margin-bottom: 10px;
+  color: #c3d1c2;
+}
+
+.footer-grid a:hover { color: var(--lime); }
+
+.copyright {
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding-top: 20px;
+  text-align: center;
+  font-size: 11px;
+  color: #c3d1c2;
+}
+
+/* CART MODAL */
+
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.55);
+  z-index: 200;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-overlay.active { display: flex; }
+
+.cart-modal {
+  background: white;
+  width: min(480px,100%);
+  padding: 28px;
+  border-radius: 16px;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  color: var(--green);
+}
+
+.close-cart {
+  border: 0;
+  background: transparent;
+  font-size: 26px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.cart-item button {
+  border: 0;
+  color: #b33;
+  background: transparent;
+  font-size: 12px;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 30px;
+  color: var(--muted);
+}
+
+.cart-checkout { width: 100%; margin-top: 20px; }
+
+/* WHATSAPP */
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 150;
+  background: #25d366;
+  color: white;
+  padding: 13px 19px;
+  border-radius: 40px;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 82px;
+    left: 0;
+    width: 100%;
+    background: var(--cream);
+    flex-direction: column;
+    padding: 25px;
+    gap: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.open { display: flex; }
+  .menu-toggle { display: block; }
+  .navbar { height: 72px; }
+  .nav-links { top: 72px; }
+
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .benefit-grid { grid-template-columns: repeat(2,1fr); }
+  .footer-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:580px) {
+  section { padding: 65px 0; }
+  .hero { min-height: 560px; }
+  .hero h1 { font-size: 45px; }
+  .hero p { font-size: 14px; }
+  .trust-grid { grid-template-columns: repeat(2,1fr); }
+  .product-grid { grid-template-columns: 1fr; }
+  .product-image { height: 250px; }
+  .benefit-grid, .process-grid { grid-template-columns: 1fr; }
+  .about-content h2, .wholesale h2, .contact-info h2 { font-size: 34px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px 15px; }
+  .logo { font-size: 26px; }
+  .cart-button { padding: 9px 11px; font-size: 11px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  NATURAL • NUTRITIOUS • DELICIOUS — HAPPY PETS START HERE
+</div>
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="logo">
+      QTS
+      <small>PET TREATS</small>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#shop">SHOP</a></li>
+      <li><a href="#about">OUR STORY</a></li>
+      <li><a href="#benefits">WHY QTS</a></li>
+      <li><a href="#wholesale">WHOLESALE</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="cart-button" onclick="openCart()">
+        CART <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="eyebrow">NATURAL GOODNESS FOR HAPPY PETS</div>
+
+      <h1>
+        Treat Them<br>
+        to Something <span>Natural.</span>
+      </h1>
+
+      <p>
+        Discover the delicious crunch of QTS air-dried
+        chicken feet treats. Made with a simple ingredient
+        for dogs and cats who deserve something special.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#shop" class="btn btn-light">EXPLORE OUR TREATS</a>
+        <a href="#about" class="btn btn-outline" style="border-color:white;color:white">
+          DISCOVER QTS
+        </a>
+      </div>
+
+      <div class="hero-note">
+        NATURAL • SIMPLE • DELICIOUS
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+
+<div class="trust-strip">
+  <div class="container trust-grid">
+    <div class="trust-item"><span>🌿</span> SIMPLE INGREDIENTS</div>
+    <div class="trust-item"><span>🐾</span> FOR DOGS & CATS</div>
+    <div class="trust-item"><span>♡</span> MADE FOR PET LOVERS</div>
+    <div class="trust-item"><span>✦</span> AIR-DRIED TREATS</div>
+  </div>
+</div>
+
+<!-- SHOP -->
+
+<section class="products" id="shop">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">DISCOVER THE QTS COLLECTION</div>
+      <h2>Goodness in Every Crunch.</h2>
+      <p>
+        Explore our chicken feet treats, created for
+        pets who love a satisfying natural chew.
+      </p>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="assets/images/dog-treats.jpg"
+               alt="QTS air-dried chicken feet treats for dogs"
+               onerror="this.style.display='none'">
+          <span class="product-tag">FOR DOGS</span>
+        </div>
+
+        <div class="product-info">
+          <h3>QTS Chicken Feet</h3>
+          <p>
+            Air-dried chicken feet treats for dogs.
+            A crunchy treat for supervised chewing.
+          </p>
+          <div class="product-bottom">
+            <span class="price">Price on request</span>
+            <button class="btn btn-green"
+              onclick="addToCart('QTS Chicken Feet for Dogs')">
+              ENQUIRE
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="assets/images/cat-treats.jpg"
+               alt="QTS chicken feet treats for cats"
+               onerror="this.style.display='none'">
+          <span class="product-tag">FOR CATS</span>
+        </div>
+
+        <div class="product-info">
+          <h3>QTS Chicken Feet</h3>
+          <p>
+            Chicken feet treats for cats.
+            A natural treat for your feline companion.
+          </p>
+          <div class="product-bottom">
+            <span class="price">Price on request</span>
+            <button class="btn btn-green"
+              onclick="addToCart('QTS Chicken Feet for Cats')">
+              ENQUIRE
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container about-grid">
+
+    <div class="about-image">
+      <img src="assets/images/qts-about.jpg"
+           alt="QTS natural pet treats"
+           onerror="this.style.display='none'">
+    </div>
+
+    <div class="about-content">
+      <div class="eyebrow">THE QTS STORY</div>
+
+      <h2>Because Our Pets Deserve the Best.</h2>
+
+      <p>
+        At QTS, we believe that treating our pets should
+        be about more than just giving them something tasty.
+        It is about choosing simple treats and celebrating
+        the special bond we share with them.
+      </p>
+
+      <p>
+        Our chicken feet treats are air-dried to create
+        a crunchy treat for dogs and cats.
+      </p>
+
+      <ul class="about-points">
+        <li>Simple, single-ingredient positioning</li>
+        <li>Air-dried chicken feet</li>
+        <li>Products for dogs and cats</li>
+        <li>A passion for happy, healthy pets</li>
+      </ul>
+
+      <a href="#shop" class="btn btn-green">EXPLORE OUR PRODUCTS</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- BENEFITS -->
+
+<section class="benefits" id="benefits">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">WHY CHOOSE QTS?</div>
+      <h2>Natural Goodness. Happy Pets.</h2>
+      <p>
+        Simple treats designed around what pets love:
+        a delicious, satisfying crunch.
+      </p>
+    </div>
+
+    <div class="benefit-grid">
+
+      <div class="benefit-card">
+        <div class="benefit-icon">🌿</div>
+        <h3>Simple Ingredients</h3>
+        <p>
+          A straightforward single-ingredient product
+          made with chicken feet.
+        </p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">💨</div>
+        <h3>Air-Dried</h3>
+        <p>
+          Air-drying is used to prepare our crunchy
+          chicken feet treats.
+        </p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">🐕</div>
+        <h3>For Dogs</h3>
+        <p>
+          A crunchy treat for dogs, offered with
+          appropriate supervision.
+        </p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">🐈</div>
+        <h3>For Cats</h3>
+        <p>
+          A treat option for feline companions,
+          subject to suitable size and feeding guidance.
+        </p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">💚</div>
+        <h3>Made for Pet Lovers</h3>
+        <p>
+          We believe the little moments of treating
+          our pets matter.
+        </p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">♡</div>
+        <h3>Natural Goodness</h3>
+        <p>
+          A simple treat to make snack time
+          a little more special.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO ORDER -->
+
+<section>
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">SIMPLE & CONVENIENT</div>
+      <h2>Getting Your Pet's Favourite Treats Is Easy.</h2>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-card">
+        <div class="process-number">1</div>
+        <h3>Explore</h3>
+        <p>Discover our chicken feet treats for dogs and cats.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">2</div>
+        <h3>Enquire</h3>
+        <p>Contact our team to confirm pricing and availability.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-number">3</div>
+        <h3>Enjoy</h3>
+        <p>Arrange your order and delivery with QTS.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHOLESALE -->
+
+<section class="wholesale" id="wholesale">
+  <div class="container wholesale-content">
+
+    <div class="eyebrow">GROW WITH QTS</div>
+
+    <h2>Interested in Stocking QTS?</h2>
+
+    <p>
+      Are you a pet shop, retailer, distributor or
+      business interested in natural pet treats?
+      We would love to hear from you.
+      Contact our team to discuss wholesale opportunities.
+    </p>
+
+    <a href="#contact" class="btn btn-green">
+      BECOME A QTS STOCKIST
+    </a>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-info">
+
+      <div class="eyebrow">LET'S CONNECT</div>
+      <h2>We'd Love to Hear From You.</h2>
+
+      <p>
+        Have a question about our products, need help
+        with an order or interested in becoming a stockist?
+        Get in touch with our team.
+      </p>
+
+      <div class="contact-detail">
+        <strong>EMAIL</strong>
+        <span id="contactEmail">hello@qts.co.za</span>
+      </div>
+
+      <div class="contact-detail">
+        <strong>WHATSAPP</strong>
+        <span>Contact our team for enquiries and orders.</span>
+      </div>
+
+      <div class="contact-detail">
+        <strong>BUSINESS ENQUIRIES</strong>
+        <span>Retail, wholesale and partnerships.</span>
+      </div>
+
+    </div>
+
+    <form class="contact-form" onsubmit="sendContact(event)">
+
+      <h3 style="color:#173d29;margin-bottom:20px">
+        Send Us a Message
+      </h3>
+
+      <input type="text" id="name"
+             placeholder="Your full name" required>
+
+      <input type="email" id="email"
+             placeholder="Your email address" required>
+
+      <select id="subject" required>
+        <option value="">Select enquiry type</option>
+        <option>Product enquiry</option>
+        <option>Order enquiry</option>
+        <option>Wholesale partnership</option>
+        <option>General enquiry</option>
+      </select>
+
+      <textarea id="message"
+                placeholder="How can we help you?"
+                required></textarea>
+
+      <button class="btn btn-green" type="submit" style="width:100%">
+        SEND MESSAGE
+      </button>
+
+      <p style="font-size:11px;margin-top:12px;color:#737b71">
+        Your message will open in WhatsApp for submission.
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-logo">QTS</div>
+        <p>
+          Natural goodness for happy pets.
+          Discover our chicken feet treats
+          for dogs and cats.
+        </p>
+      </div>
+
+      <div>
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#benefits">Why QTS</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>BUSINESS</h4>
+        <ul>
+          <li><a href="#wholesale">Wholesale</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#shop">Products</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>GET IN TOUCH</h4>
+        <ul>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#wholesale">Become a Stockist</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> QTS Pet Treats. All Rights Reserved.
+      <br>
+      Natural • Nutritious • Delicious
+    </div>
+
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a href="#" class="whatsapp-float" id="whatsappFloat"
+   target="_blank" rel="noopener">
+  ☎ WhatsApp Us
+</a>
+
+<!-- CART MODAL -->
+
+<div class="modal-overlay" id="cartOverlay" onclick="closeCartOutside(event)">
+  <div class="cart-modal">
+
+    <div class="cart-header">
+      <h2>Your Enquiry</h2>
+      <button class="close-cart" onclick="closeCart()">×</button>
+    </div>
+
+    <div id="cartItems">
+      <div class="cart-empty">Your enquiry list is empty.</div>
+    </div>
+
+    <button class="btn btn-green cart-checkout"
+            onclick="checkout()">
+      SEND ORDER ENQUIRY VIA WHATSAPP
+    </button>
+
+  </div>
+</div>
+
+<script>
+
+/* ===================================
+   QTS WEBSITE SETTINGS
+   EDIT THESE DETAILS BEFORE LAUNCH
+=================================== */
+
+// Replace with the actual QTS WhatsApp number.
+// Include country code, without + or spaces.
+// Example South Africa: 27821234567
+
+const WHATSAPP_NUMBER = "27XXXXXXXXX";
+
+const BUSINESS_EMAIL = "hello@qts.co.za";
+
+/* ===================================
+   NAVIGATION
+=================================== */
+
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("open");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks").classList.remove("open");
+  });
+});
+
+/* ===================================
+   SHOPPING / ENQUIRY CART
+=================================== */
+
+let cart = [];
+
+function addToCart(product) {
+  const existing = cart.find(item => item.name === product);
+
+  if (existing) {
+    existing.quantity++;
+  } else {
+    cart.push({ name: product, quantity: 1 });
+  }
+
+  updateCart();
+  openCart();
+}
+
+function updateCart() {
+
+  const count = cart.reduce((total, item) =>
+    total + item.quantity, 0);
+
+  document.getElementById("cartCount").textContent = count;
+
+  const container = document.getElementById("cartItems");
+
+  if (cart.length === 0) {
+    container.innerHTML =
+      '<div class="cart-empty">Your enquiry list is empty.</div>';
+    return;
+  }
+
+  container.innerHTML = cart.map((item, index) => `
+    <div class="cart-item">
+      <div>
+        <strong>${item.name}</strong><br>
+        Quantity: ${item.quantity}
+      </div>
+      <button onclick="removeItem(${index})">Remove</button>
+    </div>
+  `).join("");
+}
+
+function removeItem(index) {
+  cart.splice(index, 1);
+  updateCart();
+}
+
+function openCart() {
+  document.getElementById("cartOverlay").classList.add("active");
+}
+
+function closeCart() {
+  document.getElementById("cartOverlay").classList.remove("active");
+}
+
+function closeCartOutside(event) {
+  if (event.target.id === "cartOverlay") closeCart();
+}
+
+/* ===================================
+   WHATSAPP ORDER ENQUIRY
+=================================== */
+
+function checkout() {
+
+  if (cart.length === 0) {
+    alert("Please add a product first.");
+    return;
+  }
+
+  const items = cart.map(item =>
+    `${item.name} - Quantity: ${item.quantity}`
+  ).join("\n");
+
+  const message =
+    `Hello QTS Pet Treats!\n\nI would like to enquire about:\n\n${items}\n\nPlease confirm the prices, availability and delivery options.\n\nThank you.`;
+
+  openWhatsApp(message);
+}
+
+function openWhatsApp(message) {
+
+  if (!/^27\d{9}$/.test(WHATSAPP_NUMBER)) {
+    alert("Please configure the correct QTS WhatsApp number in the website settings.");
+    return;
+  }
+
+  const url =
+    "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
+}
+
+/* ===================================
+   CONTACT FORM
+=================================== */
+
+function sendContact(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const subject = document.getElementById("subject").value;
+  const message = document.getElementById("message").value.trim();
+
+  const whatsappMessage =
+    `Hello QTS Pet Treats!\n\n` +
+    `Name: ${name}\n` +
+    `Email: ${email}\n` +
+    `Enquiry: ${subject}\n\n` +
+    `${message}`;
+
+  openWhatsApp(whatsappMessage);
+}
+
+/* ===================================
+   FOOTER AND WHATSAPP
+=================================== */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+document.getElementById("contactEmail").textContent =
+  BUSINESS_EMAIL;
+
+const whatsappLink =
+  document.getElementById("whatsappFloat");
+
+if (/^27\d{9}$/.test(WHATSAPP_NUMBER)) {
+  whatsappLink.href =
+    "https://wa.me/" + WHATSAPP_NUMBER;
+} else {
+  whatsappLink.href = "#contact";
+  whatsappLink.removeAttribute("target");
+}
+
+</script>
+
+</body>
+</html>
